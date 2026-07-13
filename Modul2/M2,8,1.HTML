@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px 100px;
+    gap: 15px;
+    background-color: #f2f2f2;
+    padding: 10px;
+}
+
+.grid-item {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.item1 { background-color: #4CAF50; }
+.item2 { background-color: #2196F3; }
+.item3 { background-color: #FF5722; }
+.item4 { background-color: #9C27B0; }
+.item5 { background-color: #FFC107; }
+.item6 { background-color: #009688; }
+
+.item2 {
+    grid-column: span 2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="grid-container">
+    <div class="grid-item item1">1</div>
+    <div class="grid-item item2">2 (2 kolom)</div>
+    <div class="grid-item item3">3</div>
+    <div class="grid-item item4">4</div>
+    <div class="grid-item item5">5</div>
+    <div class="grid-item item6">6</div>
+</div>
+
+</body>
+</html>

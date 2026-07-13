@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: blue; /* default desktop */
+    color: white;
+    transition: 0.3s;
+}
+h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.grid-item {
+    background-color: #2196F3;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.responsive-text {
+    text-align: center;
+    font-size: 18px;
+    padding: 10px;
+}
+
+@media only screen and (max-width: 600px) {
+
+    body {
+        background-color: red; /* smartphone */
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr; /* jadi 1 kolom */
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .grid-item {
+        font-size: 16px;
+    }
+
+    .responsive-text {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Contoh Grid Responsive</h1>
+
+<p class="responsive-text">
+    Resize layar untuk melihat perubahan layout, warna, dan ukuran teks.
+</p>
+
+<div class="grid-container">
+    <div class="grid-item">Item 1</div>
+    <div class="grid-item">Item 2</div>
+    <div class="grid-item">Item 3</div>
+</div>
+
+</body>
+</html>
