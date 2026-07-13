@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Slideshow</title>
+</head>
+<body>
+
+  <h2>Galeri Gambar</h2>
+
+  <img id="slideshow-image" src="" alt="Slideshow" width="500">
+
+  <br>
+
+  <button onclick="gantiGambar(-1)">Previous</button>
+  <button onclick="gantiGambar(1)">Next</button>
+
+  <script>
+    var gambar = [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Roblox_%282025%29_%28App_Icon%29.svg/960px-Roblox_%282025%29_%28App_Icon%29.svg.png",
+      "https://d13eru2cpf9i9v.cloudfront.net/toco/1753bb15-4d89-4d80-86ee-7b3f54fd8b93-08da8d4c-dede-40f8-b0d5-3ab72e4bd343-insta_assets_crop_3d2c9627-8b37-4e8d-9058-d48bfbb79f195345926846751202339.jpg",
+      "https://placehold.co/500x300/2ecc71/ffffff?text=Gambar+3"
+    ];
+
+    var indexGambar = 0;
+    var imageElement = document.getElementById("slideshow-image");
+
+    function tampilkanGambar() {
+      imageElement.src = gambar[indexGambar];
+    }
+
+    function gantiGambar(arah) {
+      indexGambar += arah;
+
+      // Jika sudah gambar terakhir, kembali ke awal
+      if (indexGambar >= gambar.length) {
+        indexGambar = 0;
+      }
+
+      // Jika sudah gambar pertama dan menekan previous, pergi ke akhir
+      if (indexGambar < 0) {
+        indexGambar = gambar.length - 1;
+      }
+
+      tampilkanGambar();
+    }
+
+    // Tampilkan gambar pertama saat halaman dimuat
+    tampilkanGambar();
+  </script>
+
+</body>
+</html>
